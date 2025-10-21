@@ -1,5 +1,5 @@
 [
 null,
-{"id":1,"battlerName":"Actor1_1","characterIndex":0,"characterName":"SF_People1","classId":1,"equips":[2,0,0,3,0],"faceIndex":0,"faceName":"SF_People1","traits":[],"initialLevel":1,"maxLevel":99,"name":"Rafael","nickname":"","note":"","profile":""},
-{"id":2,"battlerName":"","characterIndex":0,"characterName":"","classId":9,"equips":[0,0,0,0,0],"faceIndex":0,"faceName":"SF_People1","traits":[],"initialLevel":1,"maxLevel":99,"name":"Intro","nickname":"","note":"","profile":""}
+{"id":1,"battlerName":"Rafael Criado","characterIndex":0,"characterName":"Rafael Criado","classId":1,"equips":[2,0,0,3,0],"faceIndex":0,"faceName":"Rafael Criado","traits":[],"initialLevel":1,"maxLevel":99,"name":"Rafael","nickname":"","note":"","profile":""},
+{"id":2,"battlerName":"","characterIndex":0,"characterName":"","classId":9,"equips":[0,0,0,0,0],"faceIndex":0,"faceName":"Rafael Criado","traits":[],"initialLevel":1,"maxLevel":99,"name":"Intro","nickname":"","note":"","profile":""}
 ]
