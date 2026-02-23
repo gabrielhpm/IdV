@@ -1,2 +1,8 @@
 # TCC-2025-Jogos
- TCC de 2025 (teste da nova branch)
+ 
+"Intimações do Vazio" - Projeto de TCC para obtenção do título Bacharel em Sistemas de Informação pela UniFOA.
+
+Aprovado em: 01 de Novembro de 2025
+
+
+
